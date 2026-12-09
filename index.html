@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/x-icon">
+    <title>FiorilliSystem - Login</title>
+</head>
+<body>
+      <!-- Conteudo principal do sistema -->
+    <main class="login">
+
+        <div class="marca">
+            <img src="imagens/Capelo sobre livro aberto.png" alt="logo">
+        </div>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar </p>
+
+       <form onsubmit="return entrar()" autocomplete="off">
+            <label for="Iusuario">Usário:</label>
+            <input type="text" name="usuiaro" id="Iusuario" required placeholder="Digte seu Usuario" autocomplete="name">
+
+            <label for="Isenha">Senha:</label>
+            <input type="password" name="senha" id="Isenha" placeholder="Digite Sua senha" required>
+
+            <input type="submit" value="Entrar">
+
+            <p>
+                Ainda não possui conta ?
+
+                <a href="cadastro.html">Criar uma conta</a>
+            </p>
+        </form>
+    </main>
+    <script>
+
+    function entrar() {
+
+        var usuario = document.getElementById('Iusuario').value
+        var senha = document.getElementById('Isenha').value
+
+        if (usuario == 'adminfiorilli' && senha == '123') {
+
+            window.alert(`Bem-vindo, ${usuario}!`)
+
+            window.location.href = 'painel.html'
+
+        } else {
+
+            window.alert('Usuário ou senha incorretos!')
+
+        }
+
+        return false
+    }
+
+</script>
+</body>
+</html>

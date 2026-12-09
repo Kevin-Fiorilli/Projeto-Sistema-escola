@@ -1,0 +1,298 @@
+@charset "UTF-8";
+
+/* ================================= */
+/*       CONFIGURAÇÕES GERAIS        */
+/* ================================= */
+
+.cadastro {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    width: 90%;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+/* Configuração das seções */
+
+.secao {
+    margin-bottom: 15px;
+}
+
+/* Títulos das seções */
+
+.secao > h2 {
+    background-color: #dbeafe;
+    color: #172554;
+    font-size: 16px;
+    font-weight: normal;
+    padding: 10px;
+    margin-bottom: 8px;
+}
+
+/* Espaçamento entre as linhas */
+
+.linha {
+    margin-bottom: 15px;
+}
+
+/* Organização dos campos */
+
+.campo {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+}
+
+/* Textos acima dos campos */
+
+.campo > label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+/* Configuração dos inputs e selects */
+
+.campo > input,
+.campo > select {
+    width: 100%;
+    height: 28px;
+    padding: 3px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+/* ================================= */
+/*        FILIAÇÃO DO ALUNO          */
+/* ================================= */
+
+/* Campos de nome */
+
+#nome-pai,
+#nome-mae {
+    width: 300px;
+}
+
+/* Datas de nascimento */
+
+#nascimento-pai,
+#nascimento-mae {
+    width: 150px;
+}
+
+/* Campos de CPF */
+
+#cpf-pai,
+#cpf-mae {
+    width: 200px;
+}
+
+/* Campos de RG */
+
+#rg-pai,
+#rg-mae {
+    width: 190px;
+}
+
+/* Campos de telefone */
+
+#telefone-pai,
+#telefone-mae {
+    width: 280px;
+}
+
+/* Campos de e-mail */
+
+#email-pai,
+#email-mae {
+    width: 220px;
+}
+
+/* ================================= */
+/*        LOGO DO FIORILLISYSTEM     */
+/* ================================= */
+
+.logo-cadastro {
+    float: right;
+    width: 150px;
+    margin: 15px 20px;
+}
+
+/* Impede que a logo invada outra seção */
+
+.secao::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ================================= */
+/*      RESPONSÁVEL FINANCEIRO       */
+/* ================================= */
+
+/* Campos de nome */
+
+#nome-pai-financeiro,
+#nome-mae-financeiro {
+    width: 300px;
+}
+
+/* Datas de nascimento */
+
+#nascimento-pai-financeiro,
+#nascimento-mae-financeiro {
+    width: 150px;
+}
+
+/* Campos de CPF */
+
+#cpf-pai-financeiro,
+#cpf-mae-financeiro {
+    width: 180px;
+}
+
+/* Campos de RG */
+
+#rg-pai-financeiro,
+#rg-mae-financeiro {
+    width: 180px;
+}
+
+/* Campos de telefone */
+
+#telefone-pai-financeiro,
+#telefone-mae-financeiro {
+    width: 220px;
+}
+
+/* ================================= */
+/*          DADOS ADICIONAIS         */
+/* ================================= */
+
+/* Linha 1 */
+
+#titulo-eleitor {
+    width: 200px;
+}
+
+#naturalidade {
+    width: 310px;
+}
+
+#estado {
+    width: 150px;
+}
+
+/* Linha 2 */
+
+#nome-escola {
+    width: 370px;
+}
+
+#serie {
+    width: 110px;
+}
+
+#ano-conclusao {
+    width: 130px;
+}
+
+#codigo-sistec {
+    width: 140px;
+}
+
+/* Linha 3 */
+
+#profissao {
+    width: 280px;
+}
+
+#local-trabalho {
+    width: 280px;
+}
+
+#tipo-local {
+    width: 190px;
+}
+
+/* Linha 4 */
+
+#telefone-comercial {
+    width: 160px;
+}
+
+#ramal {
+    width: 140px;
+}
+
+#horario-trabalho {
+    width: 190px;
+}
+
+/* ================================= */
+/*       DADOS DE ACESSO DO USUÁRIO  */
+/* ================================= */
+
+#usuario,
+#tipo-usuario {
+    width: 250px;
+}
+
+#senha,
+#confirmar-senha {
+    width: 250px;
+}
+
+/* Mensagem de autorização */
+
+.acesso {
+    color: green;
+    font-size: 13px;
+}
+
+/* ================================= */
+/*        BOTÕES DO CADASTRO         */
+/* ================================= */
+
+.botoes {
+    text-align: right;
+    border-top: 1px solid #cccccc;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+/* Configuração geral dos botões */
+
+.botoes > button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Botão Salvar */
+
+.salvar {
+    background-color: #2563eb;
+    color: white;
+}
+
+.salvar:hover {
+    background-color: #1e40af;
+}
+
+/* Botão Cancelar */
+
+.cancelar {
+    background-color: #64748b;
+    color: white;
+    margin-right: 10px;
+}
+
+.cancelar:hover {
+    background-color: #475569;
+}

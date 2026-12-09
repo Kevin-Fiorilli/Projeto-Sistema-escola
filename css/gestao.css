@@ -1,0 +1,387 @@
+@charset "UTF-8";
+
+/* ================================= */
+/*          TÍTULO DA PÁGINA         */
+/* ================================= */
+
+.titulo-pagina {
+    margin-bottom: 25px;
+}
+
+.titulo-pagina > h1 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.titulo-pagina > p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Menu selecionado */
+
+nav a.ativo {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* ================================= */
+/*         BLOCOS DE CONTEÚDO        */
+/* ================================= */
+
+.bloco {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px #00000020;
+}
+
+.bloco > h2,
+.bloco form > h2 {
+    background-color: #dbeafe;
+    color: #172554;
+    font-size: 17px;
+    font-weight: normal;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* Aviso demonstrativo */
+
+.aviso {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 12px;
+    font-size: 13px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* ================================= */
+/*         CAMPOS DO FORMULÁRIO      */
+/* ================================= */
+
+.linha {
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    max-width: 100%;
+}
+
+.campo > label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.campo > input,
+.campo > select,
+.campo > textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: white;
+    color: #334155;
+    box-sizing: border-box;
+}
+
+.campo > input,
+.campo > select {
+    height: 38px;
+}
+
+.campo > textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Campo selecionado */
+
+.campo > input:focus,
+.campo > select:focus,
+.campo > textarea:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+/* ================================= */
+/*        LARGURAS DOS CAMPOS        */
+/* ================================= */
+
+.pequeno {
+    width: 160px;
+}
+
+.medio {
+    width: 250px;
+}
+
+.grande {
+    width: 400px;
+}
+
+.completo {
+    width: 100%;
+    margin-right: 0;
+}
+
+/* ================================= */
+/*              BOTÕES               */
+/* ================================= */
+
+.botao {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px 5px 5px 0;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #1e40af;
+}
+
+.botao:active {
+    background-color: #172554;
+}
+
+.limpar {
+    background-color: #64748b;
+}
+
+.limpar:hover {
+    background-color: #475569;
+}
+
+/* ================================= */
+/*              TABELAS              */
+/* ================================= */
+
+/* Permite rolagem horizontal em telas pequenas */
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    min-width: 600px;
+}
+
+/* Cabeçalho da tabela */
+
+thead {
+    background-color: #172554;
+    color: white;
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Células da tabela */
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Linhas alternadas */
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Efeito ao passar o mouse */
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+/* ================================= */
+/*        SITUAÇÕES DO SISTEMA       */
+/* ================================= */
+
+.positivo {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.negativo {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.pendente {
+    color: #ea580c;
+    font-weight: bold;
+}
+
+/* ================================= */
+/*         CORES DOS CARDS           */
+/* ================================= */
+
+.verde {
+    border-top: 5px solid #16a34a;
+}
+
+.vermelho {
+    border-top: 5px solid #dc2626;
+}
+
+.laranja {
+    border-top: 5px solid #ea580c;
+}
+
+/* ================================= */
+/*         CHAMADA ESCOLAR           */
+/* ================================= */
+
+.chamada th:nth-child(n+3),
+.chamada td:nth-child(n+3) {
+    text-align: center;
+}
+
+.chamada input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #2563eb;
+}
+
+/* ================================= */
+/*     RESPONSIVIDADE PARA TABLETS   */
+/* ================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .bloco {
+        padding: 20px;
+    }
+
+    .titulo-pagina > h1 {
+        font-size: 25px;
+    }
+
+    .grande {
+        width: 350px;
+    }
+
+}
+
+/* ================================= */
+/*    RESPONSIVIDADE PARA CELULARES  */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    .titulo-pagina > h1 {
+        font-size: 22px;
+    }
+
+    .titulo-pagina > p {
+        font-size: 14px;
+    }
+
+    .bloco {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .bloco > h2,
+    .bloco form > h2 {
+        font-size: 15px;
+    }
+
+    .linha {
+        margin-bottom: 0;
+    }
+
+    .campo {
+        display: block;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .campo > input,
+    .campo > select {
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .campo > textarea {
+        font-size: 16px;
+    }
+
+    .botao {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        padding: 14px;
+        text-align: center;
+    }
+
+    .card {
+        width: 100%;
+        margin: 0 0 15px 0;
+    }
+
+    .aviso {
+        font-size: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+}
+
+/* ================================= */
+/*       CELULARES MUITO PEQUENOS    */
+/* ================================= */
+
+@media screen and (max-width: 320px) {
+
+    .bloco {
+        padding: 10px;
+    }
+
+    .titulo-pagina > h1 {
+        font-size: 19px;
+    }
+
+    .campo > label {
+        font-size: 12px;
+    }
+
+}

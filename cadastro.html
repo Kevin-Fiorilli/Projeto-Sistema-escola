@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/cadastro.css">
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+    <title>FiorilliSystem - Cadastro</title>
+</head>
+<body>
+
+    <div class="cadastro">
+
+        <form id="form-cadastro" autocomplete="off">
+
+            <p>
+                <strong>Sistema demonstrativo:</strong>
+                utilize somente dados fictícios.
+                Nenhuma informação será armazenada pelo sistema.
+            </p>
+
+            <!-- ================================= -->
+            <!--         FILIAÇÃO DO ALUNO         -->
+            <!-- ================================= -->
+
+            <div class="secao">
+
+                <h2>Filiação do Aluno</h2>
+
+                <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+                alt="Logo FiorilliSystem" class="logo-cadastro">
+
+                <!-- Linha 1 - Dados do Pai -->
+
+                <div class="linha">
+
+                    <div class="campo" id="nome-pai">
+                        <label for="Ipai">Nome do Pai</label>
+                        <input type="text" id="Ipai"
+                        placeholder="Digite o nome do pai" maxlength="100">
+                    </div>
+
+                    <div class="campo" id="nascimento-pai">
+                        <label for="iNascimento-pai">Data de Nascimento</label>
+                        <input type="date" id="iNascimento-pai">
+                    </div>
+
+                    <div class="campo" id="cpf-pai">
+                        <label for="Icpfpai">CPF</label>
+                        <input type="text" id="Icpfpai"
+                        placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="campo" id="rg-pai">
+                        <label for="irgpai">RG</label>
+                        <input type="text" id="irgpai"
+                        placeholder="12.345.678-9" maxlength="12">
+                    </div>
+
+                </div> <!-- Fecha a linha 1 -->
+
+                <!-- Linha 2 - Dados da Mãe -->
+
+                <div class="linha">
+
+                    <div class="campo" id="nome-mae">
+                        <label for="iNome">Nome da Mãe</label>
+                        <input type="text" id="iNome"
+                        placeholder="Digite o nome da mãe" maxlength="100">
+                    </div>
+
+                    <div class="campo" id="nascimento-mae">
+                        <label for="Inasc">Data de Nascimento</label>
+                        <input type="date" id="Inasc">
+                    </div>
+
+                    <div class="campo" id="cpf-mae">
+                        <label for="Icpf">CPF</label>
+                        <input type="text" id="Icpf"
+                        placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="campo" id="rg-mae">
+                        <label for="irgmae">RG</label>
+                        <input type="text" id="irgmae"
+                        placeholder="12.345.678-9" maxlength="12">
+                    </div>
+
+                </div> <!-- Fecha a linha 2 -->
+
+                <!-- Linha 3 - Telefones e E-mails -->
+
+                <div class="linha">
+
+                    <div class="campo" id="telefone-pai">
+                        <label for="Itelpai">Telefone do Pai</label>
+                        <input type="tel" id="Itelpai"
+                        placeholder="(00) 00000-0000" maxlength="15">
+                    </div>
+
+                    <div class="campo" id="email-pai">
+                        <label for="Iemailpai">E-mail do Pai</label>
+                        <input type="email" id="Iemailpai"
+                        placeholder="Digite o e-mail do pai">
+                    </div>
+
+                    <div class="campo" id="telefone-mae">
+                        <label for="telmae">Telefone da Mãe</label>
+                        <input type="tel" id="telmae"
+                        placeholder="(00) 00000-0000" maxlength="15">
+                    </div>
+
+                    <div class="campo" id="email-mae">
+                        <label for="Iemailmae">E-mail da Mãe</label>
+                        <input type="email" id="Iemailmae"
+                        placeholder="Digite o e-mail da mãe">
+                    </div>
+
+                </div> <!-- Fecha a linha 3 -->
+
+            </div> <!-- Fecha a seção Filiação do Aluno -->
+
+
+            <!-- ================================= -->
+            <!--      RESPONSÁVEL FINANCEIRO       -->
+            <!-- ================================= -->
+
+            <div class="secao">
+
+                <h2>Filiação do Responsável Financeiro</h2>
+
+                <!-- Linha 1 - Pai -->
+
+                <div class="linha">
+
+                    <div class="campo" id="nome-pai-financeiro">
+                        <label for="ipai-financeiro">Nome do Pai</label>
+                        <input type="text" id="ipai-financeiro"
+                        placeholder="Digite o nome do pai">
+                    </div>
+
+                    <div class="campo" id="nascimento-pai-financeiro">
+                        <label for="inasc-pai-financeiro">Data de Nascimento</label>
+                        <input type="date" id="inasc-pai-financeiro">
+                    </div>
+
+                    <div class="campo" id="cpf-pai-financeiro">
+                        <label for="icpf-pai-financeiro">CPF</label>
+                        <input type="text" id="icpf-pai-financeiro"
+                        placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="campo" id="rg-pai-financeiro">
+                        <label for="irg-pai-financeiro">RG</label>
+                        <input type="text" id="irg-pai-financeiro"
+                        placeholder="12.345.678-9" maxlength="12">
+                    </div>
+
+                    <div class="campo" id="telefone-pai-financeiro">
+                        <label for="itel-pai-financeiro">Telefone do Pai</label>
+                        <input type="tel" id="itel-pai-financeiro"
+                        placeholder="(00) 00000-0000" maxlength="15">
+                    </div>
+
+                </div> <!-- Fecha a linha 1 -->
+
+                <!-- Linha 2 - Mãe -->
+
+                <div class="linha">
+
+                    <div class="campo" id="nome-mae-financeiro">
+                        <label for="imae-financeiro">Nome da Mãe</label>
+                        <input type="text" id="imae-financeiro"
+                        placeholder="Digite o nome da mãe">
+                    </div>
+
+                    <div class="campo" id="nascimento-mae-financeiro">
+                        <label for="inasc-mae-financeiro">Data de Nascimento</label>
+                        <input type="date" id="inasc-mae-financeiro">
+                    </div>
+
+                    <div class="campo" id="cpf-mae-financeiro">
+                        <label for="icpf-mae-financeiro">CPF</label>
+                        <input type="text" id="icpf-mae-financeiro"
+                        placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="campo" id="rg-mae-financeiro">
+                        <label for="irg-mae-financeiro">RG</label>
+                        <input type="text" id="irg-mae-financeiro"
+                        placeholder="12.345.678-9" maxlength="12">
+                    </div>
+
+                    <div class="campo" id="telefone-mae-financeiro">
+                        <label for="itel-mae-financeiro">Telefone da Mãe</label>
+                        <input type="tel" id="itel-mae-financeiro"
+                        placeholder="(00) 00000-0000" maxlength="15">
+                    </div>
+
+                </div> <!-- Fecha a linha 2 -->
+
+            </div> <!-- Fecha a seção Responsável Financeiro -->
+
+
+            <!-- ================================= -->
+            <!--          DADOS ADICIONAIS         -->
+            <!-- ================================= -->
+
+            <div class="secao">
+
+                <h2>Dados Adicionais</h2>
+
+                <!-- Linha 1 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="titulo-eleitor">
+                        <label for="ititulo">Título de Eleitor</label>
+                        <input type="text" id="ititulo"
+                        placeholder="Digite o título de eleitor" maxlength="12">
+                    </div>
+
+                    <div class="campo" id="naturalidade">
+                        <label for="inaturalidade">Naturalidade</label>
+                        <input type="text" id="inaturalidade"
+                        placeholder="Cidade de nascimento">
+                    </div>
+
+                    <div class="campo" id="estado">
+                        <label for="iestado">Estado</label>
+
+                        <select id="iestado">
+                            <option value="">Selecione</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+
+                    </div>
+
+                </div> <!-- Fecha a linha 1 -->
+
+                <!-- Linha 2 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="nome-escola">
+                        <label for="iescola">Nome da Escola</label>
+
+                        <select id="iescola">
+                            <option value="">Selecione a escola</option>
+                            <option value="escola1">Escola Exemplo 1</option>
+                            <option value="escola2">Escola Exemplo 2</option>
+                            <option value="outra">Outra escola</option>
+                        </select>
+
+                    </div>
+
+                    <div class="campo" id="serie">
+                        <label for="iserie">Série/Grau</label>
+                        <input type="text" id="iserie"
+                        placeholder="Ex: 9º ano">
+                    </div>
+
+                    <div class="campo" id="ano-conclusao">
+                        <label for="iano">Ano de Conclusão</label>
+                        <input type="number" id="iano"
+                        placeholder="Ex: 2026" min="1900" max="2100">
+                    </div>
+
+                    <div class="campo" id="codigo-sistec">
+                        <label for="isistec">Código Sistec</label>
+                        <input type="text" id="isistec"
+                        placeholder="Digite o código">
+                    </div>
+
+                </div> <!-- Fecha a linha 2 -->
+
+                <!-- Linha 3 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="profissao">
+                        <label for="iprofissao">Profissão</label>
+                        <input type="text" id="iprofissao"
+                        placeholder="Digite a profissão">
+                    </div>
+
+                    <div class="campo" id="local-trabalho">
+                        <label for="ilocal">Local de Trabalho</label>
+                        <input type="text" id="ilocal"
+                        placeholder="Digite o local de trabalho">
+                    </div>
+
+                    <div class="campo" id="tipo-local">
+                        <label for="itipolocal">Tipo de Local</label>
+
+                        <select id="itipolocal">
+                            <option value="">Selecione</option>
+                            <option value="publico">Público</option>
+                            <option value="privado">Privado</option>
+                            <option value="autonomo">Autônomo</option>
+                            <option value="outro">Outro</option>
+                        </select>
+
+                    </div>
+
+                </div> <!-- Fecha a linha 3 -->
+
+                <!-- Linha 4 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="telefone-comercial">
+                        <label for="itelcomercial">Telefone Comercial</label>
+                        <input type="tel" id="itelcomercial"
+                        placeholder="(00) 0000-0000" maxlength="15">
+                    </div>
+
+                    <div class="campo" id="ramal">
+                        <label for="iramal">Ramal</label>
+                        <input type="text" id="iramal"
+                        placeholder="Digite o ramal" maxlength="6">
+                    </div>
+
+                    <div class="campo" id="horario-trabalho">
+                        <label for="ihorario">Horário de Trabalho</label>
+                        <input type="text" id="ihorario"
+                        placeholder="08:00 às 18:00">
+                    </div>
+
+                </div> <!-- Fecha a linha 4 -->
+
+            </div> <!-- Fecha a seção Dados Adicionais -->
+
+
+            <!-- ================================= -->
+            <!--     DADOS DE ACESSO DO USUÁRIO    -->
+            <!-- ================================= -->
+
+            <div class="secao">
+
+                <h2>Dados de Acesso do Usuário</h2>
+
+                <!-- Linha 1 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="usuario">
+                        <label for="iusuario">Nome de Usuário</label>
+                        <input type="text" id="iusuario"
+                        placeholder="Digite um usuário fictício" required>
+                    </div>
+
+                    <div class="campo" id="tipo-usuario">
+                        <label for="itipo">Tipo de Usuário</label>
+
+                        <select id="itipo" required>
+                            <option value="">Selecione</option>
+                            <option value="pai">Pai</option>
+                            <option value="mae">Mãe</option>
+                            <option value="responsavel">Responsável</option>
+                        </select>
+
+                    </div>
+
+                </div> <!-- Fecha a linha 1 -->
+
+                <!-- Linha 2 -->
+
+                <div class="linha">
+
+                    <div class="campo" id="senha">
+                        <label for="isenha">Senha</label>
+                        <input type="password" id="isenha"
+                        placeholder="Digite uma senha fictícia"
+                        autocomplete="new-password" required>
+                    </div>
+
+                    <div class="campo" id="confirmar-senha">
+                        <label for="iconfirmar">Confirmar Senha</label>
+                        <input type="password" id="iconfirmar"
+                        placeholder="Confirme a senha"
+                        autocomplete="new-password" required>
+                    </div>
+
+                </div> <!-- Fecha a linha 2 -->
+
+                <p class="acesso">
+                    O acesso será simulado após a conclusão do cadastro.
+                </p>
+
+            </div> <!-- Fecha a seção Dados de Acesso -->
+
+
+            <!-- ================================= -->
+            <!--        BOTÕES DO CADASTRO         -->
+            <!-- ================================= -->
+
+            <div class="botoes">
+
+                <button type="reset" class="cancelar">
+                    Cancelar
+                </button>
+
+                <button type="button" class="salvar">
+                    Salvar cadastro
+                </button>
+
+            </div>
+
+        </form> <!-- Fecha o formulário -->
+
+    </div> <!-- Fecha a div cadastro -->
+</body>
+</html>

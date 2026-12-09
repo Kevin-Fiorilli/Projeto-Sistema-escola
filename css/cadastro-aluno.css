@@ -1,0 +1,448 @@
+
+@charset "UTF-8";
+
+/* ================================= */
+/*          TÍTULO DA PÁGINA         */
+/* ================================= */
+
+.titulo-pagina {
+    margin-bottom: 25px;
+}
+
+.titulo-pagina > h1 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.titulo-pagina > p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Menu selecionado */
+
+nav a.ativo {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* ================================= */
+/*       FORMULÁRIO DE CADASTRO      */
+/* ================================= */
+
+.formulario-aluno {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px #00000020;
+}
+
+/* Aviso demonstrativo */
+
+.aviso {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 12px;
+    font-size: 13px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* ================================= */
+/*       SEÇÕES DO FORMULÁRIO        */
+/* ================================= */
+
+.secao {
+    margin-bottom: 25px;
+}
+
+.secao > h2 {
+    background-color: #dbeafe;
+    color: #172554;
+    font-size: 17px;
+    font-weight: normal;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* Linhas do formulário */
+
+.linha {
+    margin-bottom: 15px;
+}
+
+/* Campos do formulário */
+
+.campo {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    max-width: 100%;
+}
+
+/* Labels */
+
+.campo > label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #334155;
+}
+
+/* Inputs, selects e textarea */
+
+.campo > input,
+.campo > select,
+.campo > textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #334155;
+    box-sizing: border-box;
+}
+
+.campo > input,
+.campo > select {
+    height: 35px;
+}
+
+/* Campo de observações */
+
+.campo > textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Efeito ao selecionar um campo */
+
+.campo > input:focus,
+.campo > select:focus,
+.campo > textarea:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+/* ================================= */
+/*          DADOS PESSOAIS           */
+/* ================================= */
+
+#nome-aluno {
+    width: 450px;
+}
+
+#nascimento-aluno {
+    width: 200px;
+}
+
+#sexo {
+    width: 180px;
+}
+
+#cpf-aluno,
+#rg-aluno {
+    width: 220px;
+}
+
+#naturalidade {
+    width: 250px;
+}
+
+#nacionalidade {
+    width: 200px;
+}
+
+#estado-civil {
+    width: 170px;
+}
+
+#telefone-aluno {
+    width: 250px;
+}
+
+#email-aluno {
+    width: 350px;
+}
+
+/* ================================= */
+/*        ENDEREÇO RESIDENCIAL       */
+/* ================================= */
+
+#cep {
+    width: 150px;
+}
+
+#rua {
+    width: 400px;
+}
+
+#numero {
+    width: 100px;
+}
+
+#bairro {
+    width: 250px;
+}
+
+#cidade {
+    width: 300px;
+}
+
+#estado {
+    width: 100px;
+}
+
+#complemento {
+    width: 400px;
+}
+
+/* ================================= */
+/*          DADOS ESCOLARES          */
+/* ================================= */
+
+#matricula {
+    width: 250px;
+}
+
+#ano-letivo {
+    width: 150px;
+}
+
+#data-matricula {
+    width: 200px;
+}
+
+#serie {
+    width: 200px;
+}
+
+#turma {
+    width: 150px;
+}
+
+#turno {
+    width: 150px;
+}
+
+#situacao {
+    width: 150px;
+}
+
+#escola-anterior {
+    width: 450px;
+}
+
+/* ================================= */
+/*        DADOS DO RESPONSÁVEL       */
+/* ================================= */
+
+#nome-responsavel {
+    width: 450px;
+}
+
+#parentesco {
+    width: 220px;
+}
+
+#cpf-responsavel,
+#rg-responsavel {
+    width: 220px;
+}
+
+#telefone-responsavel {
+    width: 250px;
+}
+
+#email-responsavel {
+    width: 350px;
+}
+
+/* ================================= */
+/*       INFORMAÇÕES ADICIONAIS      */
+/* ================================= */
+
+#transporte {
+    width: 300px;
+}
+
+#observacoes {
+    width: 100%;
+    margin-right: 0;
+}
+
+/* ================================= */
+/*         BOTÕES DO CADASTRO        */
+/* ================================= */
+
+.botoes {
+    text-align: right;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+.botoes > a,
+.botoes > button {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botão voltar */
+
+.voltar {
+    background-color: #64748b;
+    color: white;
+}
+
+.voltar:hover {
+    background-color: #475569;
+}
+
+/* Botão limpar campos */
+
+.limpar {
+    background-color: #dc2626;
+    color: white;
+}
+
+.limpar:hover {
+    background-color: #991b1b;
+}
+
+/* Botão cadastrar aluno */
+
+.salvar {
+    background-color: #2563eb;
+    color: white;
+}
+
+.salvar:hover {
+    background-color: #1e40af;
+}
+
+.salvar:active {
+    background-color: #172554;
+}
+
+/* ================================= */
+/*     RESPONSIVIDADE PARA TABLETS   */
+/* ================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .formulario-aluno {
+        padding: 20px;
+    }
+
+    .campo {
+        max-width: 100%;
+    }
+
+    .titulo-pagina > h1 {
+        font-size: 25px;
+    }
+
+}
+
+/* ================================= */
+/*    RESPONSIVIDADE PARA CELULARES  */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    .titulo-pagina > h1 {
+        font-size: 22px;
+    }
+
+    .titulo-pagina > p {
+        font-size: 14px;
+    }
+
+    .formulario-aluno {
+        padding: 15px;
+    }
+
+    .secao > h2 {
+        font-size: 15px;
+    }
+
+    .linha {
+        margin-bottom: 0;
+    }
+
+    .campo {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    /* Todos os campos ocupam a largura disponível */
+
+    .secao .linha > .campo[id] {
+        width: 100%;
+    }
+
+    .campo > input,
+    .campo > select {
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .campo > textarea {
+        font-size: 16px;
+    }
+
+    .aviso {
+        font-size: 12px;
+    }
+
+    .botoes {
+        text-align: center;
+    }
+
+    .botoes > a,
+    .botoes > button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        padding: 14px;
+    }
+
+}
+
+/* ================================= */
+/*       CELULARES MUITO PEQUENOS    */
+/* ================================= */
+
+@media screen and (max-width: 320px) {
+
+    .formulario-aluno {
+        padding: 10px;
+    }
+
+    .titulo-pagina > h1 {
+        font-size: 19px;
+    }
+
+    .secao > h2 {
+        font-size: 13px;
+    }
+
+    .campo > label {
+        font-size: 12px;
+    }
+
+}

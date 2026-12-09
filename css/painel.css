@@ -1,0 +1,396 @@
+
+@charset "UTF-8";
+
+/* ================================= */
+/*       CONFIGURAÇÕES GERAIS        */
+/* ================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: 'Courier New', Courier, monospace;
+    color: #334155;
+}
+
+/* ================================= */
+/*       CABEÇALHO DO SISTEMA        */
+/* ================================= */
+
+header {
+    background-color: #172554;
+    color: white;
+    height: 80px;
+    padding: 15px 20px;
+
+    /* Mantém o cabeçalho fixo */
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+/* ================================= */
+/*           MENU LATERAL            */
+/* ================================= */
+
+nav {
+    background-color: #172554;
+    width: 200px;
+    position: fixed;
+    top: 80px;
+    bottom: 0;
+    left: 0;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px;
+    margin: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+}
+
+nav a:active {
+    background-color: #1e40af;
+}
+
+/* Controle do menu mobile */
+
+#menu-toggle {
+    position: fixed;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.menu-botao {
+    display: none;
+}
+
+/* ================================= */
+/*         CONTEÚDO PRINCIPAL        */
+/* ================================= */
+
+main {
+    margin-left: 200px;
+
+    /* Espaço reservado para o cabeçalho */
+
+    margin-top: 80px;
+    padding: 30px;
+}
+
+.painel-admin {
+    margin-bottom: 25px;
+}
+
+.painel-admin > h1 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.painel-admin > p {
+    color: #64748b;
+    font-size: 20px;
+}
+
+/* ================================= */
+/*       CONFIGURAÇÃO DOS CARDS      */
+/* ================================= */
+
+.cards {
+    width: 100%;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 8px #00000020;
+
+    display: inline-block;
+    vertical-align: top;
+
+    transition: 0.3s;
+}
+
+.card > h2 {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+.card > p {
+    font-size: 40px;
+    font-weight: bold;
+    color: #172554;
+}
+
+/* Card de alunos */
+
+#aluno {
+    border-top: 5px solid #2563eb;
+}
+
+/* Card de professores */
+
+#Prof {
+    border-top: 5px solid #16a34a;
+}
+
+/* Card de disciplinas */
+
+#dp {
+    border-top: 5px solid #9333ea;
+}
+
+/* Card de turmas */
+
+#trm {
+    border-top: 5px solid #ea580c;
+}
+
+/* Efeito ao passar o mouse */
+
+.card:hover {
+    box-shadow: 2px 4px 15px #00000040;
+}
+
+/* ================================= */
+/*          AVISOS ESCOLARES         */
+/* ================================= */
+
+.avisos {
+    background-color: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 2px 2px 8px #00000020;
+}
+
+.avisos > h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.avisos > ul {
+    list-style-position: inside;
+}
+
+.avisos li {
+    padding: 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.avisos li:last-child {
+    border-bottom: none;
+}
+
+/* ================================= */
+/*         RODAPÉ DO SISTEMA         */
+/* ================================= */
+
+footer {
+    margin-left: 200px;
+    padding: 20px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    border-top: 1px solid #e2e8f0;
+}
+
+footer > p {
+    margin-bottom: 5px;
+}
+
+/* ================================= */
+/*      RESPONSIVIDADE - TABLETS     */
+/* ================================= */
+
+@media screen and (max-width: 1024px) {
+
+    main {
+        padding: 20px;
+    }
+
+    .card {
+        width: 44%;
+        margin: 2%;
+        padding: 20px;
+    }
+
+    .painel-admin > h1 {
+        font-size: 25px;
+    }
+
+    .painel-admin > p {
+        font-size: 16px;
+    }
+
+}
+
+/* ================================= */
+/*      RESPONSIVIDADE - CELULARES   */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Cabeçalho */
+
+    header {
+        height: 120px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header p {
+        font-size: 12px;
+    }
+
+    /* Botão do menu */
+
+    .menu-botao {
+        display: inline-block;
+        background-color: #2563eb;
+        color: white;
+        padding: 7px 12px;
+        margin-top: 10px;
+        border-radius: 5px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    /* Menu lateral escondido */
+
+    nav {
+        display: none;
+        top: 120px;
+        width: 200px;
+    }
+
+    /* Abre o menu quando marcado */
+
+    #menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    /* Conteúdo principal */
+
+    main {
+        margin-left: 0;
+        margin-top: 120px;
+        padding: 15px;
+    }
+
+    .painel-admin > h1 {
+        font-size: 22px;
+    }
+
+    .painel-admin > p {
+        font-size: 14px;
+    }
+
+    /* Cards */
+
+    .card {
+        width: 44%;
+        margin: 2%;
+        padding: 15px 5px;
+        border-radius: 15px;
+    }
+
+    .card > h2 {
+        font-size: 14px;
+    }
+
+    .card > p {
+        font-size: 30px;
+    }
+
+    /* Avisos escolares */
+
+    .avisos {
+        margin-top: 20px;
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    .avisos > h2 {
+        font-size: 20px;
+    }
+
+    .avisos li {
+        font-size: 13px;
+    }
+
+    /* Rodapé */
+
+    footer {
+        margin-left: 0;
+        font-size: 12px;
+        padding: 15px;
+    }
+
+}
+
+/* ================================= */
+/*       CELULARES MUITO PEQUENOS    */
+/* ================================= */
+
+@media screen and (max-width: 320px) {
+
+    .card {
+        width: 96%;
+        margin: 2%;
+    }
+
+    .painel-admin > h1 {
+        font-size: 19px;
+    }
+
+}
+
+/* Logo do cabeçalho */
+
+.logo-painel {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100px;
+    max-height: 70px;
+    object-fit: contain;
+}

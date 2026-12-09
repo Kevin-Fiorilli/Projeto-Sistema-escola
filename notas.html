@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/gestao.css">
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+
+    <title>FiorilliSystem - Notas</title>
+</head>
+<body>
+
+    <header>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar</p>
+
+        <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+        alt="Logo FiorilliSystem" class="logo-painel">
+
+        <label for="menu-toggle" class="menu-botao">
+            &#9776; Menu
+        </label>
+    </header>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <nav>
+        <a href="painel.html">Início</a>
+        <a href="cadastro-alunos.html">Alunos</a>
+        <a href="professores.html">Professores</a>
+        <a href="disciplinas.html">Disciplinas</a>
+        <a href="notas.html" class="ativo">Notas</a>
+        <a href="frequencia.html">Frequência</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h1>Notas e Avaliações</h1>
+            <p>Gerenciamento do desempenho escolar dos alunos.</p>
+        </div>
+
+        <div class="card verde">
+            <h2>Aprovados</h2>
+            <p>2</p>
+        </div>
+
+        <div class="card laranja">
+            <h2>Recuperação</h2>
+            <p>1</p>
+        </div>
+
+        <div class="card vermelho">
+            <h2>Reprovados</h2>
+            <p>1</p>
+        </div>
+
+        <div class="bloco">
+
+            <p class="aviso">
+                Sistema demonstrativo. Utilize somente dados fictícios.
+            </p>
+
+            <h2>Lançamento de Notas</h2>
+
+            <form autocomplete="off" onsubmit="return false">
+
+                <div class="linha">
+
+                    <div class="campo grande">
+                        <label for="ialuno">Aluno</label>
+                        <select id="ialuno" required>
+                            <option value="">Selecione o aluno</option>
+                            <option>Pedro Almeida</option>
+                            <option>Lucas Silva</option>
+                            <option>Maria Santos</option>
+                            <option>João Oliveira</option>
+                        </select>
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="idisciplina">Disciplina</label>
+                        <select id="idisciplina" required>
+                            <option value="">Selecione</option>
+                            <option>Matemática</option>
+                            <option>Português</option>
+                            <option>História</option>
+                            <option>Geografia</option>
+                            <option>Ciências</option>
+                        </select>
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="iturma">Turma</label>
+                        <select id="iturma">
+                            <option>9º A</option>
+                            <option>9º B</option>
+                            <option>8º A</option>
+                            <option>8º B</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo pequeno">
+                        <label for="inota1">1º Bimestre</label>
+                        <input type="number" id="inota1"
+                        min="0" max="10" step="0.1" required>
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="inota2">2º Bimestre</label>
+                        <input type="number" id="inota2"
+                        min="0" max="10" step="0.1" required>
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="inota3">3º Bimestre</label>
+                        <input type="number" id="inota3"
+                        min="0" max="10" step="0.1" required>
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="inota4">4º Bimestre</label>
+                        <input type="number" id="inota4"
+                        min="0" max="10" step="0.1" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="botao">
+                    Lançar Notas
+                </button>
+
+                <button type="reset" class="botao limpar">
+                    Limpar
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="bloco">
+
+            <h2>Boletim Escolar</h2>
+
+            <div class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Matrícula</th>
+                            <th>Aluno</th>
+                            <th>Disciplina</th>
+                            <th>1º Bim.</th>
+                            <th>2º Bim.</th>
+                            <th>3º Bim.</th>
+                            <th>4º Bim.</th>
+                            <th>Média</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>20260001</td>
+                            <td>Pedro Almeida</td>
+                            <td>Matemática</td>
+                            <td>8,0</td>
+                            <td>9,0</td>
+                            <td>8,0</td>
+                            <td>9,0</td>
+                            <td>8,5</td>
+                            <td class="positivo">Aprovado</td>
+                        </tr>
+
+                        <tr>
+                            <td>20260002</td>
+                            <td>Lucas Silva</td>
+                            <td>Matemática</td>
+                            <td>7,0</td>
+                            <td>8,0</td>
+                            <td>7,0</td>
+                            <td>8,0</td>
+                            <td>7,5</td>
+                            <td class="positivo">Aprovado</td>
+                        </tr>
+
+                        <tr>
+                            <td>20260003</td>
+                            <td>Maria Santos</td>
+                            <td>Matemática</td>
+                            <td>5,0</td>
+                            <td>6,0</td>
+                            <td>5,0</td>
+                            <td>6,0</td>
+                            <td>5,5</td>
+                            <td class="pendente">Recuperação</td>
+                        </tr>
+
+                        <tr>
+                            <td>20260004</td>
+                            <td>João Oliveira</td>
+                            <td>Matemática</td>
+                            <td>3,0</td>
+                            <td>4,0</td>
+                            <td>3,0</td>
+                            <td>4,0</td>
+                            <td>3,5</td>
+                            <td class="negativo">Reprovado</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>FiorilliSystem &copy; 2026</p>
+        <p>Sistema de Gestão Escolar</p>
+    </footer>
+
+</body>
+</html>

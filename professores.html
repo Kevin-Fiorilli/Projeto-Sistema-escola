@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/gestao.css">
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+
+    <title>FiorilliSystem - Professores</title>
+</head>
+<body>
+
+    <header>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar</p>
+
+        <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+        alt="Logo FiorilliSystem" class="logo-painel">
+
+        <label for="menu-toggle" class="menu-botao">
+            &#9776; Menu
+        </label>
+    </header>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <nav>
+        <a href="painel.html">Início</a>
+        <a href="cadastro-alunos.html">Alunos</a>
+        <a href="professores.html" class="ativo">Professores</a>
+        <a href="disciplinas.html">Disciplinas</a>
+        <a href="notas.html">Notas</a>
+        <a href="frequencia.html">Frequência</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h1>Gestão de Professores</h1>
+            <p>Cadastro e gerenciamento dos professores.</p>
+        </div>
+
+        <div class="bloco">
+
+            <p class="aviso">
+                Sistema demonstrativo. Utilize somente dados fictícios.
+            </p>
+
+            <h2>Dados Pessoais do Professor</h2>
+
+            <form autocomplete="off" onsubmit="return false">
+
+                <div class="linha">
+
+                    <div class="campo grande">
+                        <label for="inome">Nome Completo</label>
+                        <input type="text" id="inome"
+                        placeholder="Digite o nome completo" required>
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="inascimento">Data de Nascimento</label>
+                        <input type="date" id="inascimento">
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo medio">
+                        <label for="icpf">CPF</label>
+                        <input type="text" id="icpf"
+                        placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="irg">RG</label>
+                        <input type="text" id="irg"
+                        placeholder="12.345.678-9" maxlength="12">
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo medio">
+                        <label for="itelefone">Telefone</label>
+                        <input type="tel" id="itelefone"
+                        placeholder="(00) 00000-0000" maxlength="15">
+                    </div>
+
+                    <div class="campo grande">
+                        <label for="iemail">E-mail</label>
+                        <input type="email" id="iemail"
+                        placeholder="professor@exemplo.com">
+                    </div>
+
+                </div>
+
+                <h2>Dados Profissionais</h2>
+
+                <div class="linha">
+
+                    <div class="campo grande">
+                        <label for="iformacao">Formação Acadêmica</label>
+                        <input type="text" id="iformacao"
+                        placeholder="Ex: Licenciatura em Matemática">
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="idisciplina">Disciplina</label>
+                        <select id="idisciplina" required>
+                            <option value="">Selecione</option>
+                            <option>Matemática</option>
+                            <option>Português</option>
+                            <option>História</option>
+                            <option>Geografia</option>
+                            <option>Ciências</option>
+                            <option>Inglês</option>
+                            <option>Educação Física</option>
+                            <option>Artes</option>
+                            <option>Física</option>
+                            <option>Química</option>
+                            <option>Biologia</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo medio">
+                        <label for="iadmissao">Data de Admissão</label>
+                        <input type="date" id="iadmissao">
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="icarga">Carga Horária Semanal</label>
+                        <input type="number" id="icarga"
+                        min="1" max="44" placeholder="Horas">
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="icontrato">Tipo de Contrato</label>
+                        <select id="icontrato">
+                            <option>Efetivo</option>
+                            <option>Temporário</option>
+                            <option>Substituto</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo medio">
+                        <label for="isituacao">Situação</label>
+                        <select id="isituacao">
+                            <option>Ativo</option>
+                            <option>Inativo</option>
+                            <option>Afastado</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="botao">
+                    Cadastrar Professor
+                </button>
+
+                <button type="reset" class="botao limpar">
+                    Limpar Campos
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="bloco">
+
+            <h2>Professores Cadastrados</h2>
+
+            <div class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Nome</th>
+                            <th>Disciplina</th>
+                            <th>Carga Semanal</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>PROF001</td>
+                            <td>Ricardo Almeida</td>
+                            <td>Matemática</td>
+                            <td>40h</td>
+                            <td class="positivo">Ativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>PROF002</td>
+                            <td>Mariana Silva</td>
+                            <td>Português</td>
+                            <td>40h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>PROF003</td>
+                            <td>Lucas Santos</td>
+                            <td>História</td>
+                            <td>30h</td>
+                            <td class="positivo">Ativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>PROF004</td>
+                            <td>Ana Oliveira</td>
+                            <td>Geografia</td>
+                            <td>30h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>PROF005</td>
+                            <td>Juliana Costa</td>
+                            <td>Ciências</td>
+                            <td>40h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>FiorilliSystem &copy; 2026</p>
+        <p>Sistema de Gestão Escolar</p>
+    </footer>
+
+</body>
+</html>

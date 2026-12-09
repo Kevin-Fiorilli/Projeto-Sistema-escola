@@ -1,0 +1,90 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #172554;
+    margin: 0;
+}
+
+.login {
+    background-color: white;
+    width: 80%;
+    max-width: 350px;
+    padding: 30px;
+    margin: 80px auto;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px #00000040;
+}
+
+.login h1 {
+    text-align: center;
+    color: #172554;
+}
+
+.login p {
+    text-align: center;
+    color: gray;
+}
+
+.login label {
+    display: block;
+    margin-top: 20px;
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    box-shadow: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.login input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.login input[type="submit"]:hover {
+    background-color: #00027e;
+}
+
+.marca {
+    text-align: center;
+}
+
+.marca > img {
+    width: 100px;
+}
+
+.marca > h1 {
+    margin: 5px;
+    color: #172554;
+}
+
+.marca > p {
+    margin: 0;
+    color: grey;
+}
+
+/* Personalização do link de cadastro */
+
+.login a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Quando passar o mouse */
+
+.login a:hover {
+    color: #172554;
+}
+
+/* Quando clicar no link */
+
+.login a:active {
+    color: green;
+}

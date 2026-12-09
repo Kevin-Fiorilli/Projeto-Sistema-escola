@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/gestao.css">
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+
+    <title>FiorilliSystem - Frequência</title>
+</head>
+<body>
+
+    <header>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar</p>
+
+        <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+        alt="Logo FiorilliSystem" class="logo-painel">
+
+        <label for="menu-toggle" class="menu-botao">
+            &#9776; Menu
+        </label>
+    </header>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <nav>
+        <a href="painel.html">Início</a>
+        <a href="cadastro-alunos.html">Alunos</a>
+        <a href="professores.html">Professores</a>
+        <a href="disciplinas.html">Disciplinas</a>
+        <a href="notas.html">Notas</a>
+        <a href="frequencia.html" class="ativo">Frequência</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h1>Controle de Frequência</h1>
+            <p>Gerenciamento de presenças e faltas dos alunos.</p>
+        </div>
+
+        <div class="card verde">
+            <h2>Presentes</h2>
+            <p>3</p>
+        </div>
+
+        <div class="card vermelho">
+            <h2>Ausentes</h2>
+            <p>1</p>
+        </div>
+
+        <div class="card laranja">
+            <h2>Justificadas</h2>
+            <p>1</p>
+        </div>
+
+        <div class="bloco">
+
+            <p class="aviso">
+                Sistema demonstrativo. Utilize somente dados fictícios.
+            </p>
+
+            <h2>Realizar Chamada</h2>
+
+            <form autocomplete="off" onsubmit="return false">
+
+                <div class="linha">
+
+                    <div class="campo medio">
+                        <label for="iturma">Turma</label>
+                        <select id="iturma">
+                            <option>9º A</option>
+                            <option>9º B</option>
+                            <option>8º A</option>
+                            <option>8º B</option>
+                        </select>
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="idisciplina">Disciplina</label>
+                        <select id="idisciplina">
+                            <option>Matemática</option>
+                            <option>Português</option>
+                            <option>História</option>
+                            <option>Geografia</option>
+                            <option>Ciências</option>
+                        </select>
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="idata">Data da Aula</label>
+                        <input type="date" id="idata" required>
+                    </div>
+
+                </div>
+
+                <div class="tabela-container">
+
+                    <table class="chamada">
+
+                        <thead>
+                            <tr>
+                                <th>Matrícula</th>
+                                <th>Nome do Aluno</th>
+                                <th>Presente</th>
+                                <th>Falta</th>
+                                <th>Justificada</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>20260001</td>
+                                <td>Pedro Almeida</td>
+
+                                <td>
+                                    <input type="radio" name="aluno1"
+                                    value="presente" aria-label="Pedro presente" checked>
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno1"
+                                    value="falta" aria-label="Pedro falta">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno1"
+                                    value="justificada" aria-label="Pedro falta justificada">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>20260002</td>
+                                <td>Lucas Silva</td>
+
+                                <td>
+                                    <input type="radio" name="aluno2"
+                                    value="presente" aria-label="Lucas presente" checked>
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno2"
+                                    value="falta" aria-label="Lucas falta">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno2"
+                                    value="justificada" aria-label="Lucas falta justificada">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>20260003</td>
+                                <td>Maria Santos</td>
+
+                                <td>
+                                    <input type="radio" name="aluno3"
+                                    value="presente" aria-label="Maria presente" checked>
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno3"
+                                    value="falta" aria-label="Maria falta">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno3"
+                                    value="justificada" aria-label="Maria falta justificada">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>20260004</td>
+                                <td>João Oliveira</td>
+
+                                <td>
+                                    <input type="radio" name="aluno4"
+                                    value="presente" aria-label="João presente">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno4"
+                                    value="falta" aria-label="João falta" checked>
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno4"
+                                    value="justificada" aria-label="João falta justificada">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>20260005</td>
+                                <td>Ana Ferreira</td>
+
+                                <td>
+                                    <input type="radio" name="aluno5"
+                                    value="presente" aria-label="Ana presente">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno5"
+                                    value="falta" aria-label="Ana falta">
+                                </td>
+
+                                <td>
+                                    <input type="radio" name="aluno5"
+                                    value="justificada" aria-label="Ana falta justificada" checked>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo completo">
+                        <label for="iobservacoes">Observações da Aula</label>
+
+                        <textarea id="iobservacoes" rows="4"
+                        placeholder="Digite observações fictícias"></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="botao">
+                    Registrar Frequência
+                </button>
+
+                <button type="reset" class="botao limpar">
+                    Restaurar Chamada
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>FiorilliSystem &copy; 2026</p>
+        <p>Sistema de Gestão Escolar</p>
+    </footer>
+
+</body>
+</html>

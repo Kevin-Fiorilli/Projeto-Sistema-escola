@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/gestao.css">
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+
+    <title>FiorilliSystem - Disciplinas</title>
+</head>
+<body>
+
+    <header>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar</p>
+
+        <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+        alt="Logo FiorilliSystem" class="logo-painel">
+
+        <label for="menu-toggle" class="menu-botao">
+            &#9776; Menu
+        </label>
+    </header>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <nav>
+        <a href="painel.html">Início</a>
+        <a href="cadastro-alunos.html">Alunos</a>
+        <a href="professores.html">Professores</a>
+        <a href="disciplinas.html" class="ativo">Disciplinas</a>
+        <a href="notas.html">Notas</a>
+        <a href="frequencia.html">Frequência</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h1>Disciplinas</h1>
+            <p>Gerenciamento das disciplinas escolares.</p>
+        </div>
+
+        <div class="bloco">
+
+            <p class="aviso">
+                Sistema demonstrativo. Utilize somente dados fictícios.
+            </p>
+
+            <h2>Cadastrar Disciplina</h2>
+
+            <form autocomplete="off" onsubmit="return false">
+
+                <div class="linha">
+
+                    <div class="campo pequeno">
+                        <label for="icodigo">Código</label>
+                        <input type="text" id="icodigo"
+                        placeholder="Ex: MAT001" required>
+                    </div>
+
+                    <div class="campo grande">
+                        <label for="idisciplina">Nome da Disciplina</label>
+                        <input type="text" id="idisciplina"
+                        placeholder="Digite a disciplina" required>
+                    </div>
+
+                    <div class="campo pequeno">
+                        <label for="icarga">Carga Horária</label>
+                        <input type="number" id="icarga"
+                        min="1" placeholder="Horas" required>
+                    </div>
+
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo grande">
+                        <label for="iprofessor">Professor Responsável</label>
+                        <input type="text" id="iprofessor"
+                        placeholder="Nome fictício do professor">
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="iano">Ano Letivo</label>
+                        <input type="number" id="iano" value="2026">
+                    </div>
+
+                    <div class="campo medio">
+                        <label for="isituacao">Situação</label>
+                        <select id="isituacao">
+                            <option>Ativa</option>
+                            <option>Inativa</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="botao">
+                    Cadastrar Disciplina
+                </button>
+
+                <button type="reset" class="botao limpar">
+                    Limpar
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="bloco">
+
+            <h2>Disciplinas Cadastradas</h2>
+
+            <div class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Disciplina</th>
+                            <th>Professor</th>
+                            <th>Carga Horária</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>MAT001</td>
+                            <td>Matemática</td>
+                            <td>Ricardo Almeida</td>
+                            <td>160h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>POR002</td>
+                            <td>Português</td>
+                            <td>Mariana Silva</td>
+                            <td>160h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>HIS003</td>
+                            <td>História</td>
+                            <td>Lucas Santos</td>
+                            <td>80h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>GEO004</td>
+                            <td>Geografia</td>
+                            <td>Ana Oliveira</td>
+                            <td>80h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+
+                        <tr>
+                            <td>CIE005</td>
+                            <td>Ciências</td>
+                            <td>Juliana Costa</td>
+                            <td>120h</td>
+                            <td class="positivo">Ativa</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>FiorilliSystem &copy; 2026</p>
+        <p>Sistema de Gestão Escolar</p>
+    </footer>
+
+</body>
+</html>

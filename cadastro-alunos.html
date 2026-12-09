@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/cadastro-aluno.css">
+
+    <link rel="shortcut icon" href="imagens/icone-fiorilli-512.png" type="image/png">
+
+    <title>FiorilliSystem - Cadastro de Aluno</title>
+</head>
+<body>
+
+    <!-- Cabeçalho do sistema -->
+
+    <header>
+        <h1>FiorilliSystem</h1>
+        <p>Sistema de Gestão Escolar</p>
+
+        <img src="imagens/Logotipo Educacional FiorilliSystem.png"
+        alt="Logo FiorilliSystem" class="logo-painel">
+
+        <label for="menu-toggle" class="menu-botao">
+            &#9776; Menu
+        </label>
+    </header>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <!-- Menu lateral -->
+
+    <nav>
+        <a href="painel.html">Início</a>
+        <a href="cadastro-alunos.html" class="ativo">Alunos</a>
+        <a href="professores.html">Professores</a>
+        <a href="disciplinas.html">Disciplinas</a>
+        <a href="notas.html">Notas</a>
+        <a href="frequencia.html">Frequência</a>
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <!-- Conteúdo principal -->
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h1>Cadastro de Aluno</h1>
+            <p>Cadastro de novos alunos no sistema escolar.</p>
+        </div>
+
+        <div class="formulario-aluno">
+
+            <p class="aviso">
+                Sistema demonstrativo. Utilize somente dados fictícios.
+                Nenhuma informação será enviada ou armazenada.
+            </p>
+
+            <form autocomplete="off" onsubmit="return false">
+
+                <!-- ================================= -->
+                <!--          DADOS PESSOAIS           -->
+                <!-- ================================= -->
+
+                <div class="secao">
+
+                    <h2>Dados Pessoais do Aluno</h2>
+
+                    <!-- Linha 1 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="nome-aluno">
+                            <label for="inome">Nome Completo</label>
+                            <input type="text" id="inome"
+                            placeholder="Digite o nome completo"
+                            maxlength="100" required>
+                        </div>
+
+                        <div class="campo" id="nascimento-aluno">
+                            <label for="inascimento">Data de Nascimento</label>
+                            <input type="date" id="inascimento" required>
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 2 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="sexo">
+                            <label for="isexo">Sexo</label>
+                            <select id="isexo">
+                                <option value="">Selecione</option>
+                                <option value="masculino">Masculino</option>
+                                <option value="feminino">Feminino</option>
+                                <option value="outro">Outro</option>
+                                <option value="nao-informado">Não informado</option>
+                            </select>
+                        </div>
+
+                        <div class="campo" id="cpf-aluno">
+                            <label for="icpf">CPF</label>
+                            <input type="text" id="icpf"
+                            placeholder="000.000.000-00"
+                            maxlength="14">
+                        </div>
+
+                        <div class="campo" id="rg-aluno">
+                            <label for="irg">RG</label>
+                            <input type="text" id="irg"
+                            placeholder="12.345.678-9"
+                            maxlength="12">
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 3 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="naturalidade">
+                            <label for="inaturalidade">Naturalidade</label>
+                            <input type="text" id="inaturalidade"
+                            placeholder="Cidade de nascimento">
+                        </div>
+
+                        <div class="campo" id="nacionalidade">
+                            <label for="inacionalidade">Nacionalidade</label>
+                            <input type="text" id="inacionalidade"
+                            placeholder="Ex: Brasileira">
+                        </div>
+
+                        <div class="campo" id="estado-civil">
+                            <label for="iestadocivil">Estado Civil</label>
+                            <select id="iestadocivil">
+                                <option value="">Selecione</option>
+                                <option value="solteiro">Solteiro(a)</option>
+                                <option value="casado">Casado(a)</option>
+                                <option value="divorciado">Divorciado(a)</option>
+                                <option value="viuvo">Viúvo(a)</option>
+                                <option value="nao-informado">Não informado</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 4 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="telefone-aluno">
+                            <label for="itelefone">Telefone</label>
+                            <input type="tel" id="itelefone"
+                            placeholder="(00) 00000-0000"
+                            maxlength="15">
+                        </div>
+
+                        <div class="campo" id="email-aluno">
+                            <label for="iemail">E-mail</label>
+                            <input type="email" id="iemail"
+                            placeholder="aluno@exemplo.com">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================================= -->
+                <!--        ENDEREÇO RESIDENCIAL       -->
+                <!-- ================================= -->
+
+                <div class="secao">
+
+                    <h2>Endereço Residencial</h2>
+
+                    <!-- Linha 1 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="cep">
+                            <label for="icep">CEP</label>
+                            <input type="text" id="icep"
+                            placeholder="00000-000"
+                            maxlength="9">
+                        </div>
+
+                        <div class="campo" id="rua">
+                            <label for="irua">Rua / Avenida</label>
+                            <input type="text" id="irua"
+                            placeholder="Digite o nome da rua">
+                        </div>
+
+                        <div class="campo" id="numero">
+                            <label for="inumero">Número</label>
+                            <input type="text" id="inumero"
+                            placeholder="Número">
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 2 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="bairro">
+                            <label for="ibairro">Bairro</label>
+                            <input type="text" id="ibairro"
+                            placeholder="Digite o bairro">
+                        </div>
+
+                        <div class="campo" id="cidade">
+                            <label for="icidade">Cidade</label>
+                            <input type="text" id="icidade"
+                            placeholder="Digite a cidade">
+                        </div>
+
+                        <div class="campo" id="estado">
+                            <label for="iestado">Estado</label>
+                            <select id="iestado">
+                                <option value="">Selecione</option>
+                                <option value="AC">AC</option>
+                                <option value="AL">AL</option>
+                                <option value="AP">AP</option>
+                                <option value="AM">AM</option>
+                                <option value="BA">BA</option>
+                                <option value="CE">CE</option>
+                                <option value="DF">DF</option>
+                                <option value="ES">ES</option>
+                                <option value="GO">GO</option>
+                                <option value="MA">MA</option>
+                                <option value="MT">MT</option>
+                                <option value="MS">MS</option>
+                                <option value="MG">MG</option>
+                                <option value="PA">PA</option>
+                                <option value="PB">PB</option>
+                                <option value="PR">PR</option>
+                                <option value="PE">PE</option>
+                                <option value="PI">PI</option>
+                                <option value="RJ">RJ</option>
+                                <option value="RN">RN</option>
+                                <option value="RS">RS</option>
+                                <option value="RO">RO</option>
+                                <option value="RR">RR</option>
+                                <option value="SC">SC</option>
+                                <option value="SP">SP</option>
+                                <option value="SE">SE</option>
+                                <option value="TO">TO</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 3 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="complemento">
+                            <label for="icomplemento">Complemento</label>
+                            <input type="text" id="icomplemento"
+                            placeholder="Apartamento, bloco, casa...">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================================= -->
+                <!--          DADOS ESCOLARES          -->
+                <!-- ================================= -->
+
+                <div class="secao">
+
+                    <h2>Dados Escolares e Matrícula</h2>
+
+                    <!-- Linha 1 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="matricula">
+                            <label for="imatricula">Número da Matrícula</label>
+                            <input type="text" id="imatricula"
+                            placeholder="Ex: 20260001" required>
+                        </div>
+
+                        <div class="campo" id="ano-letivo">
+                            <label for="iano">Ano Letivo</label>
+                            <input type="number" id="iano"
+                            min="2026" max="2100"
+                            value="2026" required>
+                        </div>
+
+                        <div class="campo" id="data-matricula">
+                            <label for="idatamatricula">Data da Matrícula</label>
+                            <input type="date" id="idatamatricula">
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 2 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="serie">
+                            <label for="iserie">Série / Ano</label>
+                            <select id="iserie" required>
+                                <option value="">Selecione</option>
+
+                                <optgroup label="Ensino Fundamental">
+                                    <option value="1ef">1º Ano</option>
+                                    <option value="2ef">2º Ano</option>
+                                    <option value="3ef">3º Ano</option>
+                                    <option value="4ef">4º Ano</option>
+                                    <option value="5ef">5º Ano</option>
+                                    <option value="6ef">6º Ano</option>
+                                    <option value="7ef">7º Ano</option>
+                                    <option value="8ef">8º Ano</option>
+                                    <option value="9ef">9º Ano</option>
+                                </optgroup>
+
+                                <optgroup label="Ensino Médio">
+                                    <option value="1em">1ª Série</option>
+                                    <option value="2em">2ª Série</option>
+                                    <option value="3em">3ª Série</option>
+                                </optgroup>
+
+                            </select>
+                        </div>
+
+                        <div class="campo" id="turma">
+                            <label for="iturma">Turma</label>
+                            <select id="iturma" required>
+                                <option value="">Selecione</option>
+                                <option value="A">Turma A</option>
+                                <option value="B">Turma B</option>
+                                <option value="C">Turma C</option>
+                                <option value="D">Turma D</option>
+                            </select>
+                        </div>
+
+                        <div class="campo" id="turno">
+                            <label for="iturno">Turno</label>
+                            <select id="iturno">
+                                <option value="">Selecione</option>
+                                <option value="manha">Manhã</option>
+                                <option value="tarde">Tarde</option>
+                                <option value="noite">Noite</option>
+                                <option value="integral">Integral</option>
+                            </select>
+                        </div>
+
+                        <div class="campo" id="situacao">
+                            <label for="isituacao">Situação</label>
+                            <select id="isituacao">
+                                <option value="ativo">Ativo</option>
+                                <option value="inativo">Inativo</option>
+                                <option value="transferido">Transferido</option>
+                                <option value="concluido">Concluído</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 3 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="escola-anterior">
+                            <label for="iescolaanterior">Escola Anterior</label>
+                            <input type="text" id="iescolaanterior"
+                            placeholder="Nome da escola anterior">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================================= -->
+                <!--        DADOS DO RESPONSÁVEL       -->
+                <!-- ================================= -->
+
+                <div class="secao">
+
+                    <h2>Dados do Responsável pelo Aluno</h2>
+
+                    <!-- Linha 1 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="nome-responsavel">
+                            <label for="iresponsavel">Nome Completo do Responsável</label>
+                            <input type="text" id="iresponsavel"
+                            placeholder="Digite o nome do responsável">
+                        </div>
+
+                        <div class="campo" id="parentesco">
+                            <label for="iparentesco">Parentesco</label>
+                            <select id="iparentesco">
+                                <option value="">Selecione</option>
+                                <option value="pai">Pai</option>
+                                <option value="mae">Mãe</option>
+                                <option value="avo">Avô / Avó</option>
+                                <option value="tio">Tio / Tia</option>
+                                <option value="responsavel">Responsável Legal</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 2 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="cpf-responsavel">
+                            <label for="icpfresponsavel">CPF</label>
+                            <input type="text" id="icpfresponsavel"
+                            placeholder="000.000.000-00"
+                            maxlength="14">
+                        </div>
+
+                        <div class="campo" id="rg-responsavel">
+                            <label for="irgresponsavel">RG</label>
+                            <input type="text" id="irgresponsavel"
+                            placeholder="12.345.678-9"
+                            maxlength="12">
+                        </div>
+
+                    </div>
+
+                    <!-- Linha 3 -->
+
+                    <div class="linha">
+
+                        <div class="campo" id="telefone-responsavel">
+                            <label for="itelresponsavel">Telefone do Responsável</label>
+                            <input type="tel" id="itelresponsavel"
+                            placeholder="(00) 00000-0000"
+                            maxlength="15">
+                        </div>
+
+                        <div class="campo" id="email-responsavel">
+                            <label for="iemailresponsavel">E-mail do Responsável</label>
+                            <input type="email" id="iemailresponsavel"
+                            placeholder="responsavel@exemplo.com">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================================= -->
+                <!--       INFORMAÇÕES ADICIONAIS      -->
+                <!-- ================================= -->
+
+                <div class="secao">
+
+                    <h2>Informações Adicionais</h2>
+
+                    <div class="linha">
+
+                        <div class="campo" id="transporte">
+                            <label for="itransporte">Utiliza Transporte Escolar?</label>
+                            <select id="itransporte">
+                                <option value="">Selecione</option>
+                                <option value="sim">Sim</option>
+                                <option value="nao">Não</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="linha">
+
+                        <div class="campo" id="observacoes">
+                            <label for="iobservacoes">Observações</label>
+                            <textarea id="iobservacoes"
+                            rows="5" maxlength="500"
+                            placeholder="Digite informações fictícias adicionais"></textarea>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================================= -->
+                <!--         BOTÕES DO CADASTRO        -->
+                <!-- ================================= -->
+
+                <div class="botoes">
+
+                    <a href="painel.html" class="voltar">
+                        Voltar
+                    </a>
+
+                    <button type="reset" class="limpar">
+                        Limpar Campos
+                    </button>
+
+                    <button type="submit" class="salvar">
+                        Cadastrar Aluno
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <!-- Rodapé do sistema -->
+
+    <footer>
+        <p>FiorilliSystem &copy; 2026</p>
+        <p>Sistema de Gestão Escolar</p>
+    </footer>
+
+</body>
+</html>
